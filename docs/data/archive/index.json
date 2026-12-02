@@ -8604,8 +8604,73 @@
           }
         ]
       }
+    },
+    {
+      "as_of_date": "2026-12-02",
+      "generated_at": "2026-12-02T20:57:29.808146+00:00",
+      "kind": "base",
+      "path": "base/2026-12-02.json",
+      "source": "docs/data/base.json",
+      "summary": {
+        "beta_samsung_on_skhynix_60d": 0.7440164523169392,
+        "corr_60d": 0.9269396092949086,
+        "observations": 507,
+        "period_end": "2026-12-02",
+        "period_start": "2024-11-04",
+        "spread_zscore_60d": -2.172077678518526
+      }
+    },
+    {
+      "as_of_date": "2026-12-02",
+      "generated_at": "2026-12-02T20:57:17.109529+00:00",
+      "kind": "latest",
+      "path": "latest/2026-12-02.json",
+      "source": "docs/data/latest.json",
+      "summary": {
+        "action": "WATCH",
+        "actual_hedge_h": 0.5989583333333334,
+        "samsung_price": 192000.0,
+        "score": 44,
+        "skhynix_price": 1265000.0,
+        "spread_zscore": -2.172077678518526
+      }
+    },
+    {
+      "as_of_date": "2026-12-02",
+      "generated_at": "2026-12-02T20:57:29.851391+00:00",
+      "kind": "research",
+      "path": "research/2026-12-02.json",
+      "source": "docs/data/research.json",
+      "summary": {
+        "coverage": [
+          {
+            "available": true,
+            "key": "expected_target_price",
+            "label": "예상 목표가",
+            "rows": 6
+          },
+          {
+            "available": true,
+            "key": "earnings_trend",
+            "label": "실적 추이",
+            "rows": 10
+          },
+          {
+            "available": true,
+            "key": "major_articles",
+            "label": "주요 기사",
+            "rows": 5
+          },
+          {
+            "available": true,
+            "key": "global_memory_factors",
+            "label": "메모리/글로벌 요소",
+            "rows": 5
+          }
+        ]
+      }
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-01T15:15:50.013983+00:00"
+  "updated_at": "2026-12-02T20:57:29.891184+00:00"
 }
