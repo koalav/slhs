@@ -8734,8 +8734,73 @@
           }
         ]
       }
+    },
+    {
+      "as_of_date": "2026-12-07",
+      "generated_at": "2026-12-07T07:18:07.552311+00:00",
+      "kind": "base",
+      "path": "base/2026-12-07.json",
+      "source": "docs/data/base.json",
+      "summary": {
+        "beta_samsung_on_skhynix_60d": 0.7489373520173078,
+        "corr_60d": 0.9264408054210587,
+        "observations": 507,
+        "period_end": "2026-12-07",
+        "period_start": "2024-11-07",
+        "spread_zscore_60d": -2.1400549865658274
+      }
+    },
+    {
+      "as_of_date": "2026-12-07",
+      "generated_at": "2026-12-07T07:17:55.362787+00:00",
+      "kind": "latest",
+      "path": "latest/2026-12-07.json",
+      "source": "docs/data/latest.json",
+      "summary": {
+        "action": "WATCH",
+        "actual_hedge_h": 0.6020115640639425,
+        "samsung_price": 187100.0,
+        "score": 44,
+        "skhynix_price": 1239000.0,
+        "spread_zscore": -2.1173743743072784
+      }
+    },
+    {
+      "as_of_date": "2026-12-07",
+      "generated_at": "2026-12-07T07:18:07.599602+00:00",
+      "kind": "research",
+      "path": "research/2026-12-07.json",
+      "source": "docs/data/research.json",
+      "summary": {
+        "coverage": [
+          {
+            "available": true,
+            "key": "expected_target_price",
+            "label": "예상 목표가",
+            "rows": 6
+          },
+          {
+            "available": true,
+            "key": "earnings_trend",
+            "label": "실적 추이",
+            "rows": 10
+          },
+          {
+            "available": true,
+            "key": "major_articles",
+            "label": "주요 기사",
+            "rows": 5
+          },
+          {
+            "available": true,
+            "key": "global_memory_factors",
+            "label": "메모리/글로벌 요소",
+            "rows": 5
+          }
+        ]
+      }
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-04T13:29:24.508436+00:00"
+  "updated_at": "2026-12-07T07:18:07.643737+00:00"
 }
