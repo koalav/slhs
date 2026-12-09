@@ -8864,8 +8864,73 @@
           }
         ]
       }
+    },
+    {
+      "as_of_date": "2026-12-09",
+      "generated_at": "2026-12-09T10:37:34.385074+00:00",
+      "kind": "base",
+      "path": "base/2026-12-09.json",
+      "source": "docs/data/base.json",
+      "summary": {
+        "beta_samsung_on_skhynix_60d": 0.750803693668742,
+        "corr_60d": 0.9279169374381472,
+        "observations": 507,
+        "period_end": "2026-12-09",
+        "period_start": "2024-11-11",
+        "spread_zscore_60d": -2.2941211826236985
+      }
+    },
+    {
+      "as_of_date": "2026-12-09",
+      "generated_at": "2026-12-09T10:37:21.025881+00:00",
+      "kind": "latest",
+      "path": "latest/2026-12-09.json",
+      "source": "docs/data/latest.json",
+      "summary": {
+        "action": "WATCH",
+        "actual_hedge_h": 0.6127242740766655,
+        "samsung_price": 181900.0,
+        "score": 44,
+        "skhynix_price": 1226000.0,
+        "spread_zscore": -2.2941211826236985
+      }
+    },
+    {
+      "as_of_date": "2026-12-09",
+      "generated_at": "2026-12-09T10:37:34.439903+00:00",
+      "kind": "research",
+      "path": "research/2026-12-09.json",
+      "source": "docs/data/research.json",
+      "summary": {
+        "coverage": [
+          {
+            "available": true,
+            "key": "expected_target_price",
+            "label": "예상 목표가",
+            "rows": 6
+          },
+          {
+            "available": true,
+            "key": "earnings_trend",
+            "label": "실적 추이",
+            "rows": 10
+          },
+          {
+            "available": true,
+            "key": "major_articles",
+            "label": "주요 기사",
+            "rows": 5
+          },
+          {
+            "available": true,
+            "key": "global_memory_factors",
+            "label": "메모리/글로벌 요소",
+            "rows": 5
+          }
+        ]
+      }
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-08T10:29:40.242078+00:00"
+  "updated_at": "2026-12-09T10:37:34.495027+00:00"
 }
