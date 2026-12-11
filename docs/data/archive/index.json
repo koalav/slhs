@@ -8994,8 +8994,73 @@
           }
         ]
       }
+    },
+    {
+      "as_of_date": "2026-12-11",
+      "generated_at": "2026-12-11T14:26:22.115555+00:00",
+      "kind": "base",
+      "path": "base/2026-12-11.json",
+      "source": "docs/data/base.json",
+      "summary": {
+        "beta_samsung_on_skhynix_60d": 0.7563172596592048,
+        "corr_60d": 0.9292956056982778,
+        "observations": 509,
+        "period_end": "2026-12-11",
+        "period_start": "2024-11-11",
+        "spread_zscore_60d": -1.9961113903353225
+      }
+    },
+    {
+      "as_of_date": "2026-12-11",
+      "generated_at": "2026-12-11T14:26:11.159533+00:00",
+      "kind": "latest",
+      "path": "latest/2026-12-11.json",
+      "source": "docs/data/latest.json",
+      "summary": {
+        "action": "NO_ENTRY",
+        "actual_hedge_h": 0.6047100531780197,
+        "samsung_price": 179500.0,
+        "score": 39,
+        "skhynix_price": 1194000.0,
+        "spread_zscore": -1.9961113903353225
+      }
+    },
+    {
+      "as_of_date": "2026-12-11",
+      "generated_at": "2026-12-11T14:26:22.163186+00:00",
+      "kind": "research",
+      "path": "research/2026-12-11.json",
+      "source": "docs/data/research.json",
+      "summary": {
+        "coverage": [
+          {
+            "available": true,
+            "key": "expected_target_price",
+            "label": "예상 목표가",
+            "rows": 6
+          },
+          {
+            "available": true,
+            "key": "earnings_trend",
+            "label": "실적 추이",
+            "rows": 10
+          },
+          {
+            "available": true,
+            "key": "major_articles",
+            "label": "주요 기사",
+            "rows": 5
+          },
+          {
+            "available": true,
+            "key": "global_memory_factors",
+            "label": "메모리/글로벌 요소",
+            "rows": 5
+          }
+        ]
+      }
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-10T13:54:18.090503+00:00"
+  "updated_at": "2026-12-11T14:26:22.207443+00:00"
 }
