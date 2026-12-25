@@ -9582,7 +9582,7 @@
     },
     {
       "as_of_date": "2026-12-24",
-      "generated_at": "2026-12-25T05:20:35.212460+00:00",
+      "generated_at": "2026-12-25T12:31:21.061577+00:00",
       "kind": "base",
       "path": "base/2026-12-24.json",
       "source": "docs/data/base.json",
@@ -9647,7 +9647,7 @@
     },
     {
       "as_of_date": "2026-12-25",
-      "generated_at": "2026-12-25T05:20:22.422040+00:00",
+      "generated_at": "2026-12-25T12:31:09.086470+00:00",
       "kind": "latest",
       "path": "latest/2026-12-25.json",
       "source": "docs/data/latest.json",
@@ -9662,7 +9662,7 @@
     },
     {
       "as_of_date": "2026-12-25",
-      "generated_at": "2026-12-25T05:20:35.254984+00:00",
+      "generated_at": "2026-12-25T12:31:21.102002+00:00",
       "kind": "research",
       "path": "research/2026-12-25.json",
       "source": "docs/data/research.json",
@@ -9697,5 +9697,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-25T05:20:35.292168+00:00"
+  "updated_at": "2026-12-25T12:31:21.139204+00:00"
 }
