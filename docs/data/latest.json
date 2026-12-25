@@ -5,7 +5,7 @@
     "available": false,
     "reason": "pykrx is not installed"
   },
-  "generated_at": "2026-12-24T12:49:17.161241+00:00",
+  "generated_at": "2026-12-25T05:20:22.422040+00:00",
   "market": {
     "equities": {
       "samsung": {
@@ -4587,7 +4587,7 @@
             "volume": 11735250
           }
         ],
-        "intraday_trading_value_krw": 2153682000000,
+        "intraday_trading_value_krw": 2153681000000,
         "intraday_volume": 11735250,
         "key": "samsung",
         "market_cap_krw": 1075130636011200,
@@ -9211,7 +9211,7 @@
         "yahoo_symbol": "000660.KS"
       }
     },
-    "generated_at": "2026-12-24T12:49:17.084115+00:00",
+    "generated_at": "2026-12-25T05:20:22.346197+00:00",
     "macro": {
       "kospi": {
         "error": "empty Yahoo chart result for ^KS11; query1.finance.yahoo.com: failed to fetch JSON: https://query1.finance.yahoo.com/v8/finance/chart/^KS11?range=5d&interval=5m; query2.finance.yahoo.com: failed to fetch JSON: https://query2.finance.yahoo.com/v8/finance/chart/^KS11?range=5d&interval=5m",
@@ -9304,7 +9304,7 @@
     },
     "position_1h": {
       "actual_hedge_h": 0.5808492757921796,
-      "business_days_to_expiry": 55,
+      "business_days_to_expiry": 54,
       "futures_multiplier": 10,
       "gross_notional_krw": 31979000.0,
       "margin_estimate_krw": 9323514.0,
