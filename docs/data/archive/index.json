@@ -9697,37 +9697,37 @@
     },
     {
       "as_of_date": "2026-12-28",
-      "generated_at": "2026-12-28T05:37:18.550730+00:00",
+      "generated_at": "2026-12-28T14:52:40.989401+00:00",
       "kind": "base",
       "path": "base/2026-12-28.json",
       "source": "docs/data/base.json",
       "summary": {
-        "beta_samsung_on_skhynix_60d": 0.7530553014793125,
-        "corr_60d": 0.9379438930346846,
+        "beta_samsung_on_skhynix_60d": 0.751356529638157,
+        "corr_60d": 0.9374980405106402,
         "observations": 506,
         "period_end": "2026-12-28",
         "period_start": "2024-11-28",
-        "spread_zscore_60d": -0.7336390088359315
+        "spread_zscore_60d": -0.646635143072957
       }
     },
     {
       "as_of_date": "2026-12-28",
-      "generated_at": "2026-12-28T05:37:07.331982+00:00",
+      "generated_at": "2026-12-28T14:52:29.081704+00:00",
       "kind": "latest",
       "path": "latest/2026-12-28.json",
       "source": "docs/data/latest.json",
       "summary": {
         "action": "WATCH",
-        "actual_hedge_h": 0.5719211073366121,
-        "samsung_price": 179300.0,
+        "actual_hedge_h": 0.5679914725140855,
+        "samsung_price": 179100.0,
         "score": 57,
-        "skhynix_price": 1128000.0,
-        "spread_zscore": -0.7146139868749187
+        "skhynix_price": 1119000.0,
+        "spread_zscore": -0.646635143072957
       }
     },
     {
       "as_of_date": "2026-12-28",
-      "generated_at": "2026-12-28T05:37:18.593438+00:00",
+      "generated_at": "2026-12-28T14:52:41.029297+00:00",
       "kind": "research",
       "path": "research/2026-12-28.json",
       "source": "docs/data/research.json",
@@ -9762,5 +9762,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-28T05:37:18.633159+00:00"
+  "updated_at": "2026-12-28T14:52:41.066149+00:00"
 }
