@@ -5,11 +5,11 @@
     "available": false,
     "reason": "pykrx is not installed"
   },
-  "generated_at": "2026-12-29T15:28:45.883942+00:00",
+  "generated_at": "2026-12-30T05:42:29.876198+00:00",
   "market": {
     "equities": {
       "samsung": {
-        "change_pct": 0.0095,
+        "change_pct": -0.0298,
         "code": "005930",
         "currency": "KRW",
         "exchange": "KOSPI",
@@ -4556,20 +4556,29 @@
             "high": 181800.0,
             "low": 178300.0,
             "open": 179000.0,
-            "timestamp": "2026-12-29T20:00:00+09:00",
-            "volume": 14275270
+            "timestamp": "2026-12-29T00:00:00+00:00",
+            "volume": 14275270.0
+          },
+          {
+            "close": 175700.0,
+            "date": "2026-12-30",
+            "high": 177600.0,
+            "low": 175100.0,
+            "open": 177300.0,
+            "timestamp": "2026-12-30T14:42:20.566101+09:00",
+            "volume": 7318512
           }
         ],
-        "intraday_trading_value_krw": 2573935000000,
-        "intraday_volume": 14275270,
+        "intraday_trading_value_krw": 1287848000000,
+        "intraday_volume": 7318512,
         "key": "samsung",
-        "market_cap_krw": 1054668660883200,
-        "market_status": "CLOSE",
+        "market_cap_krw": 1027191151425600,
+        "market_status": "OPEN",
         "name": "Samsung Electronics",
         "pbr": null,
         "per": null,
-        "previous_close": 178700.0,
-        "price": 180400.0,
+        "previous_close": 181100.0,
+        "price": 175700.0,
         "profile_source": "naver_finance",
         "quote_source": "naver_realtime",
         "shares_outstanding": 5846278608,
@@ -4579,11 +4588,11 @@
         ],
         "symbol": "005930.KS",
         "timezone": "Asia/Seoul",
-        "updated_at": "2026-12-29T20:00:00+09:00",
+        "updated_at": "2026-12-30T14:42:20.566101+09:00",
         "yahoo_symbol": "005930.KS"
       },
       "skhynix": {
-        "change_pct": 0.0194,
+        "change_pct": -0.0337,
         "code": "000660",
         "currency": "KRW",
         "exchange": "KOSPI",
@@ -9130,20 +9139,29 @@
             "high": 1183000.0,
             "low": 1151000.0,
             "open": 1154000.0,
-            "timestamp": "2026-12-29T20:00:00+09:00",
-            "volume": 2160788
+            "timestamp": "2026-12-29T00:00:00+00:00",
+            "volume": 2160950.0
+          },
+          {
+            "close": 1118000.0,
+            "date": "2026-12-30",
+            "high": 1124000.0,
+            "low": 1109000.0,
+            "open": 1123000.0,
+            "timestamp": "2026-12-30T14:42:23.595672+09:00",
+            "volume": 1052815
           }
         ],
-        "intraday_trading_value_krw": 2515453000000,
-        "intraday_volume": 2160788,
+        "intraday_trading_value_krw": 1174304000000,
+        "intraday_volume": 1052815,
         "key": "skhynix",
-        "market_cap_krw": 817059751508000,
-        "market_status": "CLOSE",
+        "market_cap_krw": 790201385974000,
+        "market_status": "OPEN",
         "name": "SK Hynix",
         "pbr": null,
         "per": null,
-        "previous_close": 1134000.0,
-        "price": 1156000.0,
+        "previous_close": 1157000.0,
+        "price": 1118000.0,
         "profile_source": "naver_finance",
         "quote_source": "naver_realtime",
         "shares_outstanding": 712702365,
@@ -9153,11 +9171,11 @@
         ],
         "symbol": "000660.KS",
         "timezone": "Asia/Seoul",
-        "updated_at": "2026-12-29T20:00:00+09:00",
+        "updated_at": "2026-12-30T14:42:23.595672+09:00",
         "yahoo_symbol": "000660.KS"
       }
     },
-    "generated_at": "2026-12-29T15:28:45.782988+00:00",
+    "generated_at": "2026-12-30T05:42:29.787323+00:00",
     "macro": {
       "kospi": {
         "error": "empty Yahoo chart result for ^KS11; query1.finance.yahoo.com: failed to fetch JSON: https://query1.finance.yahoo.com/v8/finance/chart/^KS11?range=5d&interval=5m; query2.finance.yahoo.com: failed to fetch JSON: https://query2.finance.yahoo.com/v8/finance/chart/^KS11?range=5d&interval=5m",
@@ -9216,75 +9234,75 @@
       "revision_diff": 0.016567460317460148,
       "samsung_op_2026_revision": 0.05624999999999991,
       "samsung_target_price": 361046.0,
-      "samsung_target_upside": 1.0013636363636365,
+      "samsung_target_upside": 1.0549003984063745,
       "skhynix_op_2026_revision": 0.039682539682539764,
       "skhynix_target_price": 2076603.0,
-      "skhynix_target_upside": 0.7963693771626297,
-      "target_pair_signal": 0.47575984743630084
+      "skhynix_target_upside": 0.8574266547406082,
+      "target_pair_signal": 0.4889988062775731
     },
     "flags": {
       "failed_20d_high": true,
       "ratio_below_ma20": true,
       "skhynix_20d_high": 1332000.0,
-      "skhynix_turnover": 0.003031823810490653,
-      "skhynix_turnover_ma20": 0.004321913047110486,
+      "skhynix_turnover": 0.0014772155274102394,
+      "skhynix_turnover_ma20": 0.004038040199291327,
       "turnover_fading": true
     },
     "metrics": {
-      "corr60": 0.9360713766927516,
-      "mcap_ratio": 0.7811779798691123,
-      "mcap_ratio_ma20": 0.8094201922669023,
-      "ols_beta60": 0.7476460747485545,
-      "samsung_1d_change": 0.009513150531617276,
-      "samsung_premium": 0.28011800866116543,
-      "samsung_vol60": 0.7028010847073533,
-      "skhynix_1d_change": 0.01940035273368612,
-      "skhynix_turnover": 0.003031823810490653,
-      "skhynix_turnover_ma20": 0.004321913047110486,
-      "skhynix_vol60": 0.8799243400353894,
-      "spread": -0.09652229072496299,
-      "spread_ma20": -0.11434420146535874,
-      "spread_zscore": -0.8551214564638169,
-      "spread_zscore_min10": -2.0924935423888216,
-      "vol_hedge_h": 0.7987062668127666
+      "corr60": 0.9361931001903399,
+      "mcap_ratio": 0.775708827869233,
+      "mcap_ratio_ma20": 0.8079663063197177,
+      "ols_beta60": 0.7475725043163287,
+      "samsung_1d_change": -0.029817780231916058,
+      "samsung_premium": 0.2891435085853855,
+      "samsung_vol60": 0.7034226699938513,
+      "skhynix_1d_change": -0.0337078651685393,
+      "skhynix_turnover": 0.0014772155274102394,
+      "skhynix_turnover_ma20": 0.004038040199291327,
+      "skhynix_vol60": 0.8809037870754204,
+      "spread": -0.10086080211903092,
+      "spread_ma20": -0.11488412798040475,
+      "spread_zscore": -0.8973070017258705,
+      "spread_zscore_min10": -1.991075785522227,
+      "vol_hedge_h": 0.7985238346280674
     },
     "position_1h": {
-      "actual_hedge_h": 0.5825438419673453,
+      "actual_hedge_h": 0.5784653593418534,
       "business_days_to_expiry": 51,
       "futures_multiplier": 10,
-      "gross_notional_krw": 31404000.0,
-      "margin_estimate_krw": 9155904.0,
-      "net_notional_krw": 8284000.0,
+      "gross_notional_krw": 30507000.0,
+      "margin_estimate_krw": 8894307.0,
+      "net_notional_krw": 8147000.0,
       "next_expiry": "2027-03-11",
-      "recommended_cash_3x_margin_krw": 27467712.0,
+      "recommended_cash_3x_margin_krw": 26682921.0,
       "rollover_watch": false,
       "samsung_contracts": 11,
-      "samsung_notional_krw": 19844000.0,
+      "samsung_notional_krw": 19327000.0,
       "skhynix_contracts": 1,
-      "skhynix_notional_krw": 11560000.0,
+      "skhynix_notional_krw": 11180000.0,
       "stress": [
         {
-          "estimated_1h_pnl_krw": -3968800.0,
+          "estimated_1h_pnl_krw": -3865400.0,
           "weighted_spread_move": -0.2
         },
         {
-          "estimated_1h_pnl_krw": -1984400.0,
+          "estimated_1h_pnl_krw": -1932700.0,
           "weighted_spread_move": -0.1
         },
         {
-          "estimated_1h_pnl_krw": -1389080.0000000002,
+          "estimated_1h_pnl_krw": -1352890.0000000002,
           "weighted_spread_move": -0.07
         },
         {
-          "estimated_1h_pnl_krw": -992200.0,
+          "estimated_1h_pnl_krw": -966350.0,
           "weighted_spread_move": -0.05
         },
         {
-          "estimated_1h_pnl_krw": 992200.0,
+          "estimated_1h_pnl_krw": 966350.0,
           "weighted_spread_move": 0.05
         },
         {
-          "estimated_1h_pnl_krw": 1984400.0,
+          "estimated_1h_pnl_krw": 1932700.0,
           "weighted_spread_move": 0.1
         }
       ]
@@ -9296,18 +9314,17 @@
         "earnings_revision": 10,
         "hynix_fade": 10,
         "spread_oversold": 0,
-        "spread_reversal": 25,
+        "spread_reversal": 15,
         "value_gap": 12
       },
       "max": 85,
       "required": {
-        "spread_reversal_confirmed": true
+        "spread_reversal_confirmed": false
       },
-      "total": 57
+      "total": 47
     },
     "series": {
       "dates": [
-        "2026-04-07",
         "2026-04-08",
         "2026-04-09",
         "2026-04-10",
@@ -9486,10 +9503,10 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "mcap_ratio": [
-        0.568279,
         0.598242,
         0.596388,
         0.60776,
@@ -9668,10 +9685,10 @@
         0.793766,
         0.778906,
         0.761664,
-        0.781178
+        0.781178,
+        0.775709
       ],
       "mcap_ratio_ma20": [
-        0.604312,
         0.603587,
         0.603238,
         0.603398,
@@ -9850,10 +9867,10 @@
         0.808394,
         0.809843,
         0.8102,
-        0.80942
+        0.80942,
+        0.807966
       ],
       "samsung_close": [
-        196500.0,
         210500.0,
         204000.0,
         206000.0,
@@ -10032,10 +10049,10 @@
         182300.0,
         183900.0,
         179100.0,
-        180400.0
+        180400.0,
+        175700.0
       ],
       "skhynix_close": [
-        916000.0,
         1033000.0,
         998000.0,
         1027000.0,
@@ -10214,10 +10231,10 @@
         1187000.0,
         1175000.0,
         1119000.0,
-        1156000.0
+        1156000.0,
+        1118000.0
       ],
       "spread": [
-        0.142549,
         0.132036,
         0.12342,
         0.114271,
@@ -10396,10 +10413,10 @@
         -0.103511,
         -0.088066,
         -0.082285,
-        -0.096522
+        -0.096522,
+        -0.100861
       ],
       "spread_ma20": [
-        0.087467,
         0.089999,
         0.091781,
         0.093573,
@@ -10578,10 +10595,10 @@
         -0.113604,
         -0.113668,
         -0.114017,
-        -0.114344
+        -0.114344,
+        -0.114884
       ],
       "spread_zscore": [
-        1.54,
         1.3422,
         1.1734,
         0.9995,
@@ -10760,7 +10777,8 @@
         -1.0495,
         -0.7674,
         -0.6466,
-        -0.8551
+        -0.8551,
+        -0.8973
       ]
     }
   }
