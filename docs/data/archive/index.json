@@ -9827,17 +9827,17 @@
     },
     {
       "as_of_date": "2026-12-30",
-      "generated_at": "2027-01-01T06:03:09.324865+00:00",
+      "generated_at": "2027-01-01T15:00:12.776656+00:00",
       "kind": "base",
       "path": "base/2026-12-30.json",
       "source": "docs/data/base.json",
       "summary": {
         "beta_samsung_on_skhynix_60d": 0.7478038141133418,
         "corr_60d": 0.9360692244731285,
-        "observations": 506,
+        "observations": 505,
         "period_end": "2026-12-30",
-        "period_start": "2024-12-02",
-        "spread_zscore_60d": -0.928628157601969
+        "period_start": "2024-12-03",
+        "spread_zscore_60d": -0.9286281576019684
       }
     },
     {
@@ -9942,7 +9942,7 @@
     },
     {
       "as_of_date": "2027-01-01",
-      "generated_at": "2027-01-01T06:02:58.195048+00:00",
+      "generated_at": "2027-01-01T14:59:59.284037+00:00",
       "kind": "latest",
       "path": "latest/2027-01-01.json",
       "source": "docs/data/latest.json",
@@ -9957,7 +9957,7 @@
     },
     {
       "as_of_date": "2027-01-01",
-      "generated_at": "2027-01-01T06:03:09.386665+00:00",
+      "generated_at": "2027-01-01T15:00:12.833657+00:00",
       "kind": "research",
       "path": "research/2027-01-01.json",
       "source": "docs/data/research.json",
@@ -9992,5 +9992,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-01T06:03:09.449748+00:00"
+  "updated_at": "2027-01-01T15:00:12.889172+00:00"
 }
